@@ -52,6 +52,6 @@ x, y, z = projection.fromGeographic(lat, lon)
 
 ```python
 # <x> and <y> are the coordinates in the chosen projection
-# <lat> and <lon> are the correspogeographical coordinates
+# <lat> and <lon> are the corresponding geographical coordinates
 lat, lon = projection.toGeographic(x, y)
 ```
